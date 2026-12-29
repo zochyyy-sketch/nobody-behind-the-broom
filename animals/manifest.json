@@ -1,0 +1,37 @@
+{
+ "elephant": {
+  "source": "meshy",
+  "triangles": 12000,
+  "original": 53422
+ },
+ "whale": {
+  "source": "meshy",
+  "triangles": 12000,
+  "original": 32312
+ },
+ "crocodile": {
+  "source": "meshy",
+  "triangles": 12000,
+  "original": 85626
+ },
+ "goose": {
+  "source": "meshy",
+  "triangles": 12000,
+  "original": 43358
+ },
+ "giraffe": {
+  "source": "meshy",
+  "triangles": 12000,
+  "original": 32970
+ },
+ "mouse": {
+  "source": "blender",
+  "triangles": 8000,
+  "original": 8000
+ },
+ "rhino": {
+  "source": "blender",
+  "triangles": 12000,
+  "original": 12000
+ }
+}
