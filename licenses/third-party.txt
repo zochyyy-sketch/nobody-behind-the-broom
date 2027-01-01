@@ -1,7 +1,7 @@
 Third-party parts
 
-* Elephant, whale, goose, giraffe and crocodile: 3D models created with Meshy (https://www.meshy.ai), CC BY 4.0, coloured and simplified for this page.
-* Rhino and mouse: sculpted by code in Blender.
+* Elephant, whale, goose, giraffe, crocodile, rhino and mouse: 3D models created with Meshy (https://www.meshy.ai), CC BY 4.0, coloured and simplified for this page.
+* Hen and platypus (folder yours): 3D models created with Meshy (Meshy 6 Lite) for another project of ours, CC BY 4.0, coloured by this page.
 * three.js: MIT License, Copyright 2010-2026 three.js authors (https://threejs.org). Text: three.txt.
 * meshoptimizer (decoder for the model files): MIT License, Copyright 2016-2026 Arseny Kapoulkine (https://github.com/zeux/meshoptimizer). Text: meshoptimizer.txt.
 * MediaPipe Face Detection in the folder face: Apache License 2.0, Copyright The MediaPipe Authors (https://github.com/google-ai-edge/mediapipe). Used only after the visitor allows the camera, and only inside the browser. Text: apache-2.0.txt.
