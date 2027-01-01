@@ -25,13 +25,13 @@
   "original": 32970
  },
  "mouse": {
-  "source": "blender",
-  "triangles": 8000,
-  "original": 8000
+  "source": "meshy",
+  "triangles": 12000,
+  "original": 56194
  },
  "rhino": {
-  "source": "blender",
+  "source": "meshy",
   "triangles": 12000,
-  "original": 12000
+  "original": 47872
  }
 }
